@@ -1,4 +1,13 @@
-
+{
+  id: 1,
+  name: "White Tiger Heritage Rugby Polo",
+  category: "T-shirts",
+  price: 50,
+  kind: "tee",
+  tone: "Navy & White",
+  image: "white-tiger-rugby-polo.png",
+  desc: "Navy and white striped rugby polo featuring the White Tiger crest."
+}
 const money = n => "$" + n.toFixed(2);
 const grid = document.getElementById("productGrid");
 const cartDrawer = document.getElementById("cartDrawer");
