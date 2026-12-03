@@ -1,17 +1,4 @@
-const products = [
-  {id:1,name:"Essential Pullover Hoodie",category:"Hoodies",price:88,kind:"hoodie",tone:"CORE BLACK",desc:"A clean everyday layer with a relaxed shape and considered details."},
-  {id:2,name:"Studio Zip Hoodie",category:"Hoodies",price:98,kind:"hoodie",tone:"STONE",desc:"An easy zip-through layer designed for everyday rotation."},
-  {id:3,name:"Heavyweight Logo Tee",category:"T-shirts",price:42,kind:"tee",tone:"WASHED BLACK",desc:"A substantial cotton tee with a minimal White Tiger mark."},
-  {id:4,name:"Everyday Box Tee",category:"T-shirts",price:38,kind:"tee",tone:"BONE",desc:"A versatile relaxed-fit tee for a clean daily uniform."},
-  {id:5,name:"Relaxed Sweatpant",category:"Sweatpants",price:78,kind:"pants",tone:"CORE BLACK",desc:"Comfort-led sweatpants with a relaxed straight-leg silhouette."},
-  {id:6,name:"Uniform Denim",category:"Jeans",price:96,kind:"jeans",tone:"INDIGO",desc:"A timeless denim shape built to work with the rest of your wardrobe."},
-  {id:7,name:"Everyday Short",category:"Shorts",price:54,kind:"shorts",tone:"GRAPHITE",desc:"An easy short with a clean finish and comfortable fit."},
-  {id:8,name:"Minimal Coach Jacket",category:"Jackets",price:118,kind:"jacket",tone:"CORE BLACK",desc:"A lightweight outer layer with understated, versatile styling."},
-  {id:9,name:"WT Logo Cap",category:"Accessories",price:32,kind:"accessory",tone:"BLACK",desc:"A simple finishing piece with an understated embroidered mark."},
-  {id:10,name:"Everyday Tote",category:"Accessories",price:28,kind:"accessory",tone:"NATURAL",desc:"A practical carryall for everyday essentials."},
-  {id:11,name:"Track Jacket",category:"Jackets",price:110,kind:"jacket",tone:"STONE",desc:"A modern track layer with a streamlined silhouette."},
-  {id:12,name:"Utility Short",category:"Shorts",price:58,kind:"shorts",tone:"STONE",desc:"A versatile warm-weather staple with a clean utility feel."}
-];
+
 const money = n => "$" + n.toFixed(2);
 const grid = document.getElementById("productGrid");
 const cartDrawer = document.getElementById("cartDrawer");
